@@ -4,7 +4,7 @@ GreyScript Prime is an extension for **Grey Script** that adds additional method
 
 [`Example Screenshot`](#example) 
 
-Limited custom formatting of DocBlocks and Plant UML allow for insertion to GreyScript Compiler.
+DocBlocks and Plant UML allowed!
 ***
 # GreyScript Prime ![Static Badge](https://img.shields.io/badge/version-0.1a-red)
 
