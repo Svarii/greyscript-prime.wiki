@@ -25,7 +25,7 @@
     - [remove_sup](wiki#remove_sup)
   - Extraction & Formatting
     - [extract_between](wiki#extract_between)
-    - [format](#format)
+    - [format](#**.format)
 
 - [Number Methods](wiki#number-methods)
   - [plus](wiki#plus)
