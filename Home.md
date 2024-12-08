@@ -26,50 +26,50 @@ GreyScript Prime is designed to optimize development efficiency. Through a set o
 
 ## String Methods
 
-**.color**
+#### **.color**
 Apply a color to the text:
     newString = "Hello"
     print(newString.color("blue")) // <color=blue>Hello</color>
 
-**.bold**
+#### **.bold**
     newString = "Hello"
     print(newString.bold) // <b>Hello</b>
 
-**.italic**
+#### **.italic**
     newString = "Hello"
     print(newString.italic) // <i>Hello</i>
 
-**.underline**
+#### **.underline**
     newString = "Hello"
     print(newString.underline) // <u>Hello</u>
 
-**.strike**
+#### **.strike**
     newString = "Hello"
     print(newString.strike) // <s>Hello</s>
 
-**.mark**
+#### **.mark**
     newString = "Hello"
     print(newString.mark) // <mark>Hello</mark>
 
-**.sub (Subscript)**
+#### **.sub (Subscript)**
     newString = "Hello"
     print(newString.sub) // <sub>Hello</sub>
 
-**.sup (Superscript)**
+#### **.sup (Superscript)**
     newString = "Hello"
     print(newString.sup) // <sup>Hello</sup>
 
-**.remove_char_last**
+#### **.remove_char_last**
     newString = "Hello"
     print(newString.remove_char_last) // Hell
 
-**.remove_bold**
+#### **.remove_bold**
     newString = "<b>Hello</b>"
     print(newString.remove_bold) // Hello
 
 Similar removal methods exist for italic, underline, strike, mark, sub, and sup.
 
-**.extract_between**
+#### **.extract_between**
     newString = "<b>0x53C737</b>"
     print(newString.extract_between("<b>", "</b>")) // 0x53C737
 
@@ -83,35 +83,35 @@ Similar removal methods exist for italic, underline, strike, mark, sub, and sup.
 
 ## Number Methods
 
-**.plus**
+#### **.plus**
     newNumber = 40
     result = newNumber.plus(2)
     print(result) // 42
 
-**.minus**
+#### **.minus**
     newNumber = 44
     result = newNumber.minus(2)
     print(result) // 42
 
-**.diff**
+#### **.diff**
     newNumber = 44
     newNumber2 = 2
     result = newNumber.diff(newNumber2)
     print(result) // 42
 
-**.greater_than**
+#### **.greater_than**
     myNumber = 42
     myNumber2 = 100
     result = myNumber.greater_than(myNumber2)
     print(result) // 0 (false)
 
-**.lesser_than**
+#### **.lesser_than**
     myNumber = 42
     myNumber2 = 100
     result = myNumber.lesser_than(myNumber2)
     print(result) // 1 (true)
 
-**.random_from**
+#### **.random_from**
 (Generates a random number in a specified range)
     // Usage example would go here once defined
 
@@ -119,12 +119,12 @@ Similar removal methods exist for italic, underline, strike, mark, sub, and sup.
 
 ## List Methods
 
-**.trim**
+#### **.trim**
     myList = ["", "string", "string", "", ""]
     result = myList.trim
     print(result) // ["string", "string"]
 
-**.print**
+#### **.print**
     myList = ["string1", "string2"]
     myList.print
     // Outputs:
@@ -135,7 +135,7 @@ Similar removal methods exist for italic, underline, strike, mark, sub, and sup.
 
 ## Functions Overview
 
-**load_lib**
+#### **load_lib**
     lib = load_lib
     lib = load_lib("metaxploit.so")
     lib = load_lib("metaxploit.so", "/lib")
