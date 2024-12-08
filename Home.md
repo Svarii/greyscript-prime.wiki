@@ -73,7 +73,7 @@ Similar removal methods exist for italic, underline, strike, mark, sub, and sup.
     newString = "<b>0x53C737</b>"
     print(newString.extract_between("<b>", "</b>")) // 0x53C737
 
-**#.format** (String interpolation)
+**.format** (String interpolation)
     variableString = "The quick brown %s jumps over the lazy %s"
     animalsList = ["fox", "dog"]      
     sentence = variableString.format(animalsList)
