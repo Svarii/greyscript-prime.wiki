@@ -5,48 +5,48 @@
 
 - [String Methods](Home#string-methods)
   - Formatting Tags
-    - [Color](Home#color)
-    - [Bold](Home#bold)
-    - [Italic](Home#italic)
-    - [Underline](Home#underline)
-    - [Strike](Home#strike)
-    - [Mark](Home#mark)
+    - [Color](wiki#color)
+    - [Bold](wiki#bold)
+    - [Italic](wiki#italic)
+    - [Underline](wiki#underline)
+    - [Strike](wiki#strike)
+    - [Mark](wiki#mark)
   - Sub/Superscript
-    - [Sub](Home#sub)
-    - [Sup](Home#sup)
+    - [Sub](wiki#sub)
+    - [Sup](wiki#sup)
   - Removal Methods
-    - [remove_char_last](Home#remove_char_last)
-    - [remove_bold](Home#remove_bold)
-    - [remove_italic](Home#remove_italic)
-    - [remove_underline](Home#remove_underline)
-    - [remove_strike](Home#remove_strike)
-    - [remove_mark](Home#remove_mark)
-    - [remove_sub](Home#remove_sub)
-    - [remove_sup](Home#remove_sup)
+    - [remove_char_last](wiki#remove_char_last)
+    - [remove_bold](wiki#remove_bold)
+    - [remove_italic](wiki#remove_italic)
+    - [remove_underline](wiki#remove_underline)
+    - [remove_strike](wiki#remove_strike)
+    - [remove_mark](wiki#remove_mark)
+    - [remove_sub](wiki#remove_sub)
+    - [remove_sup](wiki#remove_sup)
   - Extraction & Formatting
-    - [extract_between](Home#extract_between)
-    - [format](Home#format)
+    - [extract_between](wiki#extract_between)
+    - [format](wiki#format)
 
-- [Number Methods](Home#number-methods)
-  - [plus](Home#plus)
-  - [minus](Home#minus)
-  - [diff](Home#diff)
-  - [greater_than](Home#greater_than)
-  - [lesser_than](Home#lesser_than)
-  - [random_from](Home#random_from)
+- [Number Methods](wiki#number-methods)
+  - [plus](wiki#plus)
+  - [minus](wiki#minus)
+  - [diff](wiki#diff)
+  - [greater_than](wiki#greater_than)
+  - [lesser_than](wiki#lesser_than)
+  - [random_from](wiki#random_from)
 
-- [List Methods](Home#list-methods)
-  - [trim](Home#trim)
-  - [print](Home#print)
+- [List Methods](wiki#list-methods)
+  - [trim](wiki#trim)
+  - [print](wiki#print)
 
-- [Functions Overview](Home#functions-overview)
-  - [load_lib](Home#load_lib)
+- [Functions Overview](wiki#functions-overview)
+  - [load_lib](wiki#load_lib)
 
-- [Class Overview](Home#class-overview)
-  - [SystemObject](Home#systemobject)
-    - [get_system_object](Home#systemobject)   <!-- Adjust if you have a sub-heading for get_system_object -->
-    - [terminal.computer.get_name](Home#systemobject)  <!-- Adjust if you have individual headings -->
-    - [terminal.shell.launch](Home#systemobject)       <!-- Adjust if you have individual headings -->
-  - [Port Memory Object](Home#port-memory-object)
+- [Class Overview](wiki#class-overview)
+  - [SystemObject](wiki#systemobject)
+    - [get_system_object](wiki#systemobject)   <!-- Adjust if you have a sub-heading for get_system_object -->
+    - [terminal.computer.get_name](wiki#systemobject)  <!-- Adjust if you have individual headings -->
+    - [terminal.shell.launch](wiki#systemobject)       <!-- Adjust if you have individual headings -->
+  - [Port Memory Object](wiki#port-memory-object)
 
-- [Example](Home#example)
+- [Example](wiki#example)
