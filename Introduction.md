@@ -1,0 +1,1 @@
+GreyScript Prime is designed to optimize development efficiency. Through a set of intuitive helper methods, developers can quickly format text, manipulate numeric values, trim lists, and even integrate with system-level objects from within Grey Script code.
