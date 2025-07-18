@@ -82,7 +82,7 @@ GreyScript Prime is an extension for **Grey Script** that adds additional method
 > </details>
 
 ---
-See figure <sup><a href="#bool_text">1</a></sup>
+<sup><a href="/append_file/#append_file">append_file diagram</a></sup>
 
 # 🅰️ ![Static Badge](https://img.shields.io/badge/string-methods-darkorange)
 
