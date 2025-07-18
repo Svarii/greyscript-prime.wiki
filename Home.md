@@ -2,6 +2,8 @@
 
 GreyScript Prime is an extension for **Grey Script** that adds additional methods for object manipulation. With the combination of `Greybel VS`, `Plant UML`, and `Markdown Preview Enhanced with litvis`, this tool is designed to enhance your coding efficiency in **VSCode**.
 
+<sup><a href="wiki/file_append">file_append diagram</a></sup>
+
 > # Table of Contents
 > 
 > <details>
@@ -82,7 +84,6 @@ GreyScript Prime is an extension for **Grey Script** that adds additional method
 > </details>
 
 ---
-<sup><a href="/append_file">append_file diagram</a></sup>
 
 # 🅰️ ![Static Badge](https://img.shields.io/badge/string-methods-darkorange)
 
